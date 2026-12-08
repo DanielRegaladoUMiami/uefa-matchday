@@ -6,7 +6,11 @@ readme = "README.md"
 requires-python = ">=3.11"
 license = { text = "Apache-2.0" }
 authors = [{ name = "Daniel Regalado" }]
-dependencies = []
+dependencies = [
+    "httpx>=0.29.0",
+    "pandas>=3.1.2",
+    "pyarrow>=26.0.1",
+]
 
 [build-system]
 requires = ["hatchling"]

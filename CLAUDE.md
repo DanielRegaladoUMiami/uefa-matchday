@@ -23,7 +23,10 @@ written by LLM analysts. It shows numbers and analysis; the user decides what to
   League slugs: `uefa.champions`, `uefa.europa`, `uefa.europa.conf`; `all` for a team's full schedule.
 - Kalshi public API: series `KXUCL*`, `KXUEL*`, `KXUECL*` (game, total, spread, BTTS).
 - Polymarket Gamma API: series 10204 (UCL), 10209 (UEL), 10437 (UECL). Needs gzip for `limit` > 50.
-- Opponent rating: ClubElo if its API is reachable, otherwise an Elo computed from ESPN results.
+- Opponent rating: computed here from ESPN results (joint Bradley-Terry fit, `ratings.py`). ClubElo's
+  API did not answer on 2026-12-08. Why this method: `docs/experiments/2026-12-08-opponent-rating.md`.
+- ESPN gaps: no domestic league for several small countries, Romania and Switzerland stop in
+  September 2025. Those teams are rated on European matches only and show few rows.
 - Injuries are NOT in ESPN. They come from the injuries analyst (LLM + web search, sources cited).
 
 ## Data rules (do not break these)
@@ -53,7 +56,8 @@ v0.1 — data tables validated on real teams, market snapshot, analysts on 3 tes
 ```bash
 uv sync
 uv run pytest
-uv run python app.py   # local Gradio app
+uv run python -m uefa_matchday.build   # download ESPN data, fit ratings (about 2 min cold)
+uv run python app.py                   # local Gradio app (not built yet)
 ```
 
 ## Where things live

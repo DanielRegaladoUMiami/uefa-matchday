@@ -1,11 +1,12 @@
 # Roadmap — UEFA Matchday
 
 ## Current milestone: v0.1
-- [ ] ESPN ingest: fixtures for the three competitions and each team's full match history
-- [ ] Opponent rating on match date (ClubElo or own Elo) and the high / mid / low bands
-- [ ] Split tables per team: all / high / mid / low / similar-to-today × total / home / away
+- [x] ESPN ingest: fixtures for the three competitions and each team's full match history
+- [x] Opponent rating on match date (own joint fit; ClubElo was unreachable) and the high / mid / low bands
+- [x] Split tables per team: all / high / mid / low / similar-to-today × total / home / away
 - [ ] Validate the tables and the band cut-offs on 2-3 real teams with Daniel
-- [ ] Market snapshot: Kalshi and Polymarket prices matched to each fixture (bid, ask, volume)
+- [ ] Market snapshot: Kalshi winner prices done (60 of 72 events matched by name); still missing the
+      12 unmatched names, Kalshi totals / BTTS / spread, and Polymarket
 - [ ] Analysts: form, head-to-head and context, injuries (web search), synthesis — 3 test matches first
 - [ ] Gradio app and private Hugging Face Space, checked at 360 / 390 / 768 / 1024 / 1440 px
 

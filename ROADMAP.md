@@ -4,7 +4,7 @@
 - [x] ESPN ingest: fixtures for the three competitions and each team's full match history
 - [x] Opponent rating on match date (own joint fit; ClubElo was unreachable) and the high / mid / low bands
 - [x] Split tables per team: all / high / mid / low / similar-to-today × total / home / away
-- [ ] Validate the tables and the band cut-offs on 2-3 real teams with Daniel
+- [x] Validate the tables and the band cut-offs with Daniel (1750 / 1550, similar = ±75; approved 2026-12-08)
 - [ ] Market snapshot: Kalshi winner prices done (60 of 72 events matched by name); still missing the
       12 unmatched names, Kalshi totals / BTTS / spread, and Polymarket
 - [ ] Analysts: form, head-to-head and context, injuries (web search), synthesis — 3 test matches first
